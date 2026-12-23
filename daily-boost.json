@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-22",
-  "bark-game": 0,
-  "buaa-schedule": 3,
+  "date": "2026-12-23",
+  "bark-game": 1,
+  "buaa-schedule": 0,
   "fox-a": 1,
-  "navivisor": 1,
-  "schedule-cockpit": 5,
-  "lit-reader": 5,
-  "thunder-fighter": 2,
+  "navivisor": 2,
+  "schedule-cockpit": 2,
+  "lit-reader": 1,
+  "thunder-fighter": 1,
   "pi-sparkle": 0
 }
