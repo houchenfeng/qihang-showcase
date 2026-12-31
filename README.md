@@ -149,14 +149,8 @@
 
 ---
 
-## 点赞功能
+## 喜欢与展示计数
 
-每个项目卡片右下角有点赞按钮，点赞数据存储在仓库的 `likes.json` 文件中。
+项目卡片上的数字读取公开的 `likes.json`，作为展示计数。点击爱心会在当前浏览器通过 `localStorage` 保存或取消喜欢，不修改仓库或公共计数。
 
-**配置 GitHub Token（可选，不配置则使用 localStorage 模式）：**
-
-1. 打开 [GitHub Fine-grained tokens](https://github.com/settings/tokens?type=beta)
-2. 创建新 token，资源所有者选本仓库，权限勾选 **Contents → Read & write**
-3. 将 token 填入 `index.html` 中的 `GITHUB_TOKEN` 变量
-
-> 不配置 token 时，点赞数据仅存在浏览器本地（localStorage），不同用户看不到彼此的点赞。
+静态 GitHub Pages 前端不需要 GitHub Token，也不应嵌入任何凭据。如果需要跨设备的真实互动，请另行部署带认证、限流和最小权限的服务端；不得由公开页面直接调用受保护的仓库写入接口。
