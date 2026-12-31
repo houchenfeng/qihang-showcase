@@ -23,10 +23,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Inject like token
-        if: vars.LIKE_DISPATCH_TOKEN != ''
-        run: sed -i "s|__LIKE_TOKEN__|${{ vars.LIKE_DISPATCH_TOKEN }}|g" index.html
-
       - name: Setup Pages
         uses: actions/configure-pages@v4
 
